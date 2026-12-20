@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR" hidden><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'sha384-+wXyqiVaQsYL7VakCCpScx7tV7QETE6RSPstk8Jsvi6qhVba1px7W/AS3D61kOrl' 'sha384-hIZaQU4kSvaxy4w/BCAhtfUPXW5sf0vCClvBtkzEBiiqPT1uFmla0v8GHjB/l/I1' 'sha384-opMIr3/X3ud+3FYNQh4LKo/SmPTlvXiOphM36HWkzTXAg2y4uDtkwoOThSgW3+sh'; style-src 'self'; media-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; frame-src 'none'; form-action 'self'">
+<script>if(window.self===window.top)document.documentElement.removeAttribute('hidden')</script>
+<title>Orbit — Crie em outra órbita</title>
+<meta name="description" content="Baixe vídeos autorizados, extraia áudio e crie com o Orbit Cut. Editor, narração por IA e legendas automáticas para Windows x64.">
+<meta name="theme-color" content="#070812">
+<meta property="og:title" content="Orbit 3.3 · Crie em outra órbita"><meta property="og:image" content="https://orbit-media-studio.github.io/poster.jpg">
+<link rel="icon" href="planet.svg"><link rel="stylesheet" href="orbit.css?v=334" integrity="sha384-0EuakcRUSdywlTDuReD01PJUx9RzbvotbIk5FZ8OtOFCSnj1M62L4Yq+VRjFn8AH"><link rel="preload" as="font" crossorigin href="manrope.woff2" type="font/woff2">
+</head><body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 4.7 10.5 3.5v8H2zm10-1.4L22 2v9.5H12zM2 13h8.5v7.6L2 19.4zm10 0h10v9l-10-1.3z"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.8Q6 2 8.6 3.5L21 11q1.5 1 0 2L8.6 20.5Q6 22 6 19.2Z"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M10 3q.8 9 9 10-8.2.9-9 9Q9 14 1 13q8-1 9-10ZM19 1v6m-3-3h6"/></symbol>
+<symbol id="cut" viewBox="0 0 24 24"><circle cx="5" cy="6" r="3"/><circle cx="5" cy="18" r="3"/><path d="m7.5 8 13 12m-13-4L21 4"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v4m-4 0h8"/></symbol>
+<symbol id="mix" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 18h10m4 0h4"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="18" r="2"/></symbol>
+<symbol id="yt" viewBox="0 0 32 32"><rect x="1" y="5.5" width="30" height="21" rx="6" fill="#ff173b"/><path fill="white" d="M13 11v10l9-5z"/></symbol>
+<symbol id="tik" viewBox="0 0 32 32"><path id="note" d="M15 3h5q.6 6 7 7v5q-4 0-7-2v8a8 8 0 1 1-9-8v5a3.3 3.3 0 1 0 4 3z" fill="#00f2ea"/><use href="#note" transform="translate(2 1)" class="red"/><path fill="white" d="M16 4h4q.6 6 7 7v4q-4 0-7-2v8a7.5 7.5 0 1 1-9-7v4a3.6 3.6 0 1 0 5 3z"/></symbol>
+<linearGradient id="ig" x1="0" y1="1" x2=".7" y2="0"><stop stop-color="#ffd933"/><stop offset=".48" stop-color="#ff265f"/><stop offset="1" stop-color="#9235fc"/></linearGradient>
+<symbol id="insta" viewBox="0 0 32 32"><rect x="2" y="2" width="28" height="28" rx="8" fill="url(#ig)"/><g fill="none" stroke="white" stroke-width="2.2"><rect x="6" y="6" width="20" height="20" rx="6"/><circle cx="16" cy="16" r="5"/></g><circle cx="22.4" cy="9.8" r="1.5" fill="white"/></symbol>
+<symbol id="spot" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#1ed760"/><path d="M6.5 11q10-3 19 1.8M8 16q9-2.5 16 1.6M9 21q7-2 13 1" stroke="#071621" stroke-width="2.6" stroke-linecap="round" fill="none"/></symbol>
+</svg>
+<header><div class="wrap">
+<a class="brand" href="#inicio" aria-label="Orbit início"><img src="planet.svg" alt=""><span class="wordmark">Orbit</span></a>
+<nav id="links" aria-label="Seções do Orbit"><a href="#inicio" class="active">Início</a><a href="#recursos">Recursos</a><a href="#demo">Na prática</a><a href="#vozes">Vozes</a><a href="#duvidas">Dúvidas</a></nav>
+<div class="actions"><a class="glass get" href="#baixar"><svg aria-hidden="true"><use href="#download"/></svg> Baixar Orbit</a><button id="menu" aria-controls="links" aria-label="Menu" aria-expanded="false"><b></b><b></b></button></div>
+</div></header>
+<main>
+<section id="inicio" class="hero">
+<canvas id="sky"></canvas>
+<div class="wrap inner">
+<div class="copy">
+<a class="version" href="#baixar"><i></i> Orbit 3.3 <em></em> Versão de teste <span>›</span></a>
+<h1>Crie em<br><span>outra órbita.</span></h1>
+<p>Baixe vídeos, extraia áudio e edite com IA. Do primeiro link ao corte final, tudo no seu PC.</p>
+<div class="ctas"><a class="primary get" href="#baixar"><svg aria-hidden="true"><use href="#win"/></svg> Baixar para Windows</a><button class="watch"><i><svg aria-hidden="true"><use href="#play"/></svg></i> Ver demonstração</button></div>
+<div class="meta">Windows 64 bits <b>·</b> 1,10 GB <b>·</b> Sem cadastro</div>
+</div>
+<div class="art">
+<div class="orbit"><canvas id="agent" aria-hidden="true"></canvas><button id="pulse" aria-label="Animar o assistente Orbit"></button></div>
+<button class="float sun watch" aria-label="Assistir à demonstração do Orbit"><video muted playsinline loop preload="none" poster="sun.webp" src="sun.mp4"></video><i><svg aria-hidden="true"><use href="#play"/></svg></i><time>0:24</time><u></u></button>
+<button class="float planet watch" aria-label="Ver o Orbit Cut em ação"><video muted playsinline loop preload="none" poster="saturn.webp" src="saturn.mp4"></video><i><svg aria-hidden="true"><use href="#play"/></svg></i><time>0:24</time></button>
+<button class="float sound" aria-label="Ouvir amostra de narração da Lia" aria-pressed="false"><i><svg aria-hidden="true"><use href="#mic"/></svg></i><div class="bars"></div><small><svg aria-hidden="true"><use href="#play"/></svg></small></button>
+</div>
+</div>
+<div class="wrap base"><a href="#recursos" class="scroll"><i></i>Role para explorar</a><div class="platforms"><span><svg aria-hidden="true"><use href="#yt"/></svg> YouTube</span><span><svg aria-hidden="true"><use href="#tik"/></svg> TikTok</span><span><svg aria-hidden="true"><use href="#insta"/></svg> Instagram</span><a href="#spotify"><svg aria-hidden="true"><use href="#spot"/></svg> Spotify</a></div>
+<button id="motion" aria-label="Pausar animações" title="Pausar animações"><span></span></button></div>
+</section>
+<section id="recursos"><div class="wrap story">
+<div class="featureText"><div class="eyebrow"><svg aria-hidden="true"><use href="#spark"/></svg> Orbit Cut</div><h2>Uma ideia.<br><span>Seu filme.</span></h2>
+<div class="tabs" role="group" aria-label="Ferramentas">
+<button aria-pressed="true"><svg aria-hidden="true"><use href="#cut"/></svg> <span>Cortes inteligentes<small>Encontre os melhores trechos pela fala e pelo movimento. Revise e corte os escolhidos de uma vez.</small></span></button>
+<button aria-pressed="false"><svg aria-hidden="true"><use href="#mic"/></svg> <span>Voz e legendas<small>Compare três leituras por trecho com vozes em português. Gere legendas sincronizadas no seu computador.</small></span></button>
+<button aria-pressed="false"><svg aria-hidden="true"><use href="#mix"/></svg> <span>Cor e movimento<small>Aplique filtros, combine transições e desacelere uma cena. Exporte até em 4K a 60 fps.</small></span></button>
+</div></div>
+<div class="screen"><img src="edit.jpg" loading="lazy" alt="Editor Orbit Cut com faixas de vídeo, áudio e texto"><img src="voicex.jpg" loading="lazy" alt="Painel de narração e seleção de três leituras" hidden><img src="motion.jpg" loading="lazy" alt="Opções de transição e cor no Orbit Cut" hidden></div>
+</div></section>
+<section id="demo" class="wrap appear">
+  <div class="eyebrow"><svg aria-hidden="true"><use href="#play"/></svg> Dentro do editor</div>
+  <h2>Orbit <span>na prática.</span></h2>
+  <div class="theater">
+    <div class="stage">
+      <video id="lesson" preload="none" playsinline controls poster="narrar.webp" src="narrar.mp4" aria-label="Da frase à narração"><track kind="captions" srclang="pt-BR" label="Português" src="narrar.vtt"></video>
+      <button id="startLesson" class="watch" aria-label="Reproduzir demonstração selecionada"><i><svg aria-hidden="true"><use href="#play"/></svg></i></button>
+    </div>
+    <div class="playlist" role="group" aria-label="Demonstrações do Orbit">
+     <button data-file="narrar" aria-pressed="true"><img src="narrar.webp" alt="" loading="lazy"><span><small>01　 NARRAÇÃO</small>Da frase à narração</span><time>0:19</time></button>
+     <button data-file="transicao" aria-pressed="false"><img src="transicao.webp" alt="" loading="lazy"><span><small>02　 TRANSIÇÕES</small>Duas cenas, uma íris</span><time>0:13</time></button>
+     <button data-file="cor" aria-pressed="false"><img src="cor.webp" alt="" loading="lazy"><span><small>03　 COR</small>Três tons de pôr do sol</span><time>0:13</time></button>
+     <button data-file="orbit" aria-pressed="false"><img src="poster.jpg" alt="" loading="lazy"><span><small>04　 VISÃO GERAL</small>Um ponto de luz</span><time>0:24</time></button>
+    </div>
+  </div>
+  <p id="lessonLine" aria-live="polite">Clara explica como gerar três leituras, ouvir a voz da Lia e inserir a fala na pista. A espera pela geração foi encurtada.</p>
+</section>
+<section id="vozes" class="wrap appear">
+<div class="eyebrow"><svg aria-hidden="true"><use href="#mic"/></svg> Estúdio de voz · Português do Brasil</div>
+<h2>Uma frase. <span>Quatro vozes.</span></h2>
+<p>Ouça a mesma frase em cada voz ou explore uma cena diferente por intérprete. Todas as amostras foram sintetizadas no Orbit.</p>
+<div class="voiceDeck">
+ <div class="cast" role="group" aria-label="Escolha uma voz para ouvir">
+  <button data-voice="lia" aria-pressed="true"><i></i><span>Lia<small>Suave</small></span><svg aria-hidden="true"><use href="#play"/></svg></button>
+  <button data-voice="caio" aria-pressed="false"><i></i><span>Caio<small>Conversa</small></span><svg aria-hidden="true"><use href="#play"/></svg></button>
+  <button data-voice="clara" aria-pressed="false"><i></i><span>Clara<small>Expressiva</small></span><svg aria-hidden="true"><use href="#play"/></svg></button>
+  <button data-voice="davi" aria-pressed="false"><i></i><span>Davi<small>Grave</small></span><svg aria-hidden="true"><use href="#play"/></svg></button>
+ </div>
+ <div class="studio">
+ <div class="takes" role="group" aria-label="Roteiro da amostra"><button aria-pressed="true">Mesma frase</button><button aria-pressed="false">Cenas diferentes</button></div>
+ <blockquote aria-live="polite">Olha lá! Tá vendo aquela luz? É a primeira estrela da noite.</blockquote>
+ <div class="listen"><button id="playLine" aria-label="Ouvir Lia"><svg aria-hidden="true"><use href="#play"/></svg></button><div class="scrubber"><div class="peaks" aria-hidden="true"></div><input id="playhead" type="range" min="0" max="1000" value="0" aria-label="Posição da narração"></div><time id="voicetime">0:00</time></div>
+ <small id="announce" role="status">Lia · Suave</small>
+ </div>
+</div>
+</section>
+<section id="duvidas" class="wrap appear"><h2>Antes de <span>baixar.</span></h2><div class="faq">
+<details><summary>Preciso de uma placa de vídeo?</summary><p>A narração local também funciona pelo processador. Uma GPU NVIDIA compatível pode acelerar a geração de voz. Projetos em 4K exigem mais memória, espaço e tempo de exportação.</p></details>
+<details><summary>O Orbit funciona sem internet?</summary><p>Você pode editar arquivos locais, gerar vozes e transcrever sem conexão. Downloads e tendências precisam de internet. ElevenLabs é opcional, exige conta e pode consumir créditos.</p></details>
+<details id="spotify"><summary>O que posso baixar em cada plataforma?</summary><p>O Orbit analisa links compatíveis do YouTube, TikTok e Instagram. As opções dependem da fonte, da região e das permissões. No Spotify, o Orbit consulta dados da faixa e capa, sem baixar diretamente a música do catálogo. Use somente conteúdo próprio ou autorizado.</p></details>
+<details><summary>Como atualizar o Orbit?</summary><p>Salve o projeto e faça uma cópia de segurança antes de atualizar. Clique na versão na barra superior. Em Preferências, ative “Receber versões de teste” para continuar no canal de testes. Se preferir o instalador desta página, saia pela bandeja do Windows antes de abrir o arquivo.</p></details>
+<details><summary>Como instalar com segurança?</summary><p>Baixe o arquivo oficial e compare o SHA-256. O Windows pode exibir um aviso porque esta edição de teste ainda não tem certificado Authenticode. O Orbit 3.3 verifica a assinatura própria das atualizações e a integridade de seus componentes antes de iniciar. Se o código divergir, não execute o arquivo.</p></details>
+</div></section>
+<section id="baixar" class="appear"><img src="planet.svg" alt="" width="94"><h2>Entre em <span>órbita.</span></h2><p>Orbit 3.3.0 para Windows x64 · 1,10 GB</p><a class="primary get" href="#baixar"><svg aria-hidden="true"><use href="#win"/></svg> Baixar para Windows</a><a class="more" href="https://github.com/DOUGAO001/orbit-download/releases/tag/v3.3.0">Notas da versão de teste ↗</a></section>
+</main>
+<footer class="wrap"><a class="brand" href="#inicio"><img src="planet.svg" alt=""><span class="wordmark">Orbit</span></a><span>Use apenas mídias próprias ou autorizadas.</span><a href="privacidade.html">Privacidade e termos</a><a href="#inicio">Voltar ao topo ↑</a></footer>
+<dialog id="player" aria-label="Demonstração do Orbit"><form method="dialog"><button aria-label="Fechar vídeo">×</button></form><video playsinline controls preload="none" src="orbit.mp4" poster="poster.jpg"><track kind="captions" srclang="pt-BR" label="Português" src="orbit.vtt"></video></dialog>
+<dialog id="install" aria-labelledby="getTitle">
+<form method="dialog"><button aria-label="Fechar">×</button></form>
+<canvas id="cloud" width="960" height="490" aria-hidden="true"></canvas>
+<div class="installBody">
+<div class="build"><i></i> Orbit 3.3.0 · Versão de teste</div>
+<h3 id="getTitle" aria-live="polite">Orbit para Windows</h3><p id="size">Windows x64　·　1,10 GB</p>
+<a id="exe" href="https://github.com/DOUGAO001/orbit-download/releases/download/v3.3.0/Instalar.Orbit.3.3.0.exe"><img src="planet.svg" alt=""><span>Baixar instalador</span><svg aria-hidden="true"><use href="#download"/></svg></a>
+<p id="transfer" role="status"></p>
+<p id="warning">Versão de teste sem certificado do Windows. Confira o SHA-256 antes de executar.</p>
+<div class="fileTools"><button id="hash">Copiar SHA-256</button><a href="https://github.com/DOUGAO001/orbit-download/releases/tag/v3.3.0" target="_blank" rel="noopener">Ver no GitHub ↗</a></div>
+</div></dialog>
+<script src="orbit.js?v=334" integrity="sha384-hIZaQU4kSvaxy4w/BCAhtfUPXW5sf0vCClvBtkzEBiiqPT1uFmla0v8GHjB/l/I1"></script><script src="journey.js?v=334" integrity="sha384-opMIr3/X3ud+3FYNQh4LKo/SmPTlvXiOphM36HWkzTXAg2y4uDtkwoOThSgW3+sh"></script></body></html>
