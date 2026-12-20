@@ -176,7 +176,7 @@ all('.watch').forEach(btn=>{
 player.onclose=()=>film.pause()
 all('dialog').forEach(d=>d.onclick=e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}})
 all('.get').forEach(a=>a.onclick=e=>{e.preventDefault();openInstaller()})
-const hash='2e224c217af8e41a94fa42ddf1dabef73507dbffaaf05a3f331fbccde40061fd'
+const hash='50ce6826b3ab5ee42115b1a703d160e81700a933b9459266259148f674e8cef8'
 $('#hash').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(hash);b.textContent='SHA-256 copiado ✓'}catch{b.textContent=hash}}
 const nav=$('nav'),menu=$('#menu')
 document.addEventListener('keydown',e=>{
